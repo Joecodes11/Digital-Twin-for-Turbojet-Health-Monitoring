@@ -25,7 +25,7 @@
 %   - faults are applied from t = 0, so features use only t >= 2 s
 
 %% 0. Setup
-exampleDir = 'C:\Users\joyle\PoliMi(Acads)\Sem_3\DT_for_HUMS\REPORT\T-MATS-master\Trunk\TMATS_Examples\Example_GasTurbine_Dyn';
+exampleDir = 'C:\T-MATS-master\Trunk\TMATS_Examples\Example_GasTurbine_Dyn';
 cd(exampleDir)
 GasTurbine_Dyn_setup_everything          % creates MWS (the engine parameters)
 mdl = 'Engine_Work';                     % our copy of the model; the original template is not changed
